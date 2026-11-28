@@ -1,0 +1,93 @@
+{
+  "old_version": "collector-1.14",
+  "new_version": "collector-2.0",
+  "polls": 5,
+  "fields": [
+    {
+      "key": "poll_interval",
+      "type": "integer",
+      "old": {"wire": "poll_interval", "default": 30},
+      "new": {"wire": "poll_interval_s", "default": 30},
+      "note": "单位不变(秒);纯换名"
+    },
+    {
+      "key": "request_timeout",
+      "type": "integer",
+      "old": {"wire": "timeout", "default": 10},
+      "new": {"wire": "request_timeout", "default": 5},
+      "note": "换名,同时收紧默认超时"
+    },
+    {
+      "key": "batch_size",
+      "type": "integer",
+      "old": {"wire": "batch_size", "default": 100},
+      "new": {"wire": "batch_size", "default": 200},
+      "note": "名称不变,默认批次放大"
+    },
+    {
+      "key": "mode",
+      "type": "string",
+      "old": {"wire": "mode", "default": "auto"},
+      "new": {"wire": "mode_name", "default": "auto"},
+      "note": "纯换名;显式配置旧键的实例切换后回落到 auto"
+    }
+  ],
+  "instances": [
+    {
+      "id": "A-old-then-lag",
+      "start": "old",
+      "switch_poll": 3,
+      "config": {
+        "poll_interval": 120,
+        "timeout": 12,
+        "batch_size": 30,
+        "mode": "manual"
+      }
+    },
+    {
+      "id": "B-starts-new",
+      "start": "new",
+      "config": {
+        "poll_interval_s": 120,
+        "request_timeout": 12,
+        "batch_size": 30,
+        "mode_name": "manual"
+      }
+    },
+    {
+      "id": "C-switch-after-window",
+      "start": "old",
+      "switch_poll": 9,
+      "config": {
+        "poll_interval": 45,
+        "timeout": 9,
+        "batch_size": 120,
+        "mode": "manual"
+      }
+    },
+    {
+      "id": "D-migrated-both-keys",
+      "start": "new",
+      "config": {
+        "poll_interval": 120,
+        "poll_interval_s": 120,
+        "timeout": 12,
+        "request_timeout": 12,
+        "batch_size": 30,
+        "mode": "manual",
+        "mode_name": "manual"
+      }
+    },
+    {
+      "id": "E-defaults-only",
+      "start": "old",
+      "switch_poll": 2
+    }
+  ],
+  "rules": [
+    {"id": "slow_poll", "field": "poll_interval", "op": ">", "threshold": 60, "severity": "warning"},
+    {"id": "timeout_high", "field": "request_timeout", "op": ">=", "threshold": 8, "severity": "error"},
+    {"id": "batch_small", "field": "batch_size", "op": "<", "threshold": 50, "severity": "info"},
+    {"id": "mode_override", "field": "mode", "op": "==", "threshold": "manual", "severity": "warning"}
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "old_version": "collector-1.14",
+  "new_version": "collector-1.15-rename-only",
+  "polls": 3,
+  "fields": [
+    {
+      "key": "mode",
+      "type": "string",
+      "old": {"wire": "mode", "default": "auto"},
+      "new": {"wire": "mode_name", "default": "auto"},
+      "note": "只换名,默认值不变"
+    }
+  ],
+  "instances": [
+    {
+      "id": "old-start-migrated",
+      "start": "old",
+      "switch_poll": 2,
+      "config": {"mode": "manual", "mode_name": "manual"}
+    },
+    {"id": "new-start", "start": "new", "config": {"mode_name": "manual"}}
+  ],
+  "rules": [
+    {"id": "manual_mode", "field": "mode", "op": "==", "threshold": "manual", "severity": "warning"}
+  ]
+}

@@ -1,0 +1,362 @@
+{
+  "A-old-then-lag": {
+    "1": {
+      "alerts": {
+        "batch_small": "fire",
+        "mode_override": "fire",
+        "slow_poll": "fire",
+        "timeout_high": "fire"
+      },
+      "payload": {
+        "batch_size": 30,
+        "mode": "manual",
+        "poll_interval": 120,
+        "timeout": 12
+      }
+    },
+    "2": {
+      "alerts": {
+        "batch_small": "fire",
+        "mode_override": "fire",
+        "slow_poll": "fire",
+        "timeout_high": "fire"
+      },
+      "payload": {
+        "batch_size": 30,
+        "mode": "manual",
+        "poll_interval": 120,
+        "timeout": 12
+      }
+    },
+    "3": {
+      "alerts": {
+        "batch_small": "fire",
+        "mode_override": "clear",
+        "slow_poll": "clear",
+        "timeout_high": "clear"
+      },
+      "payload": {
+        "batch_size": 30,
+        "mode_name": "auto",
+        "poll_interval_s": 30,
+        "request_timeout": 5
+      }
+    },
+    "4": {
+      "alerts": {
+        "batch_small": "fire",
+        "mode_override": "clear",
+        "slow_poll": "clear",
+        "timeout_high": "clear"
+      },
+      "payload": {
+        "batch_size": 30,
+        "mode_name": "auto",
+        "poll_interval_s": 30,
+        "request_timeout": 5
+      }
+    },
+    "5": {
+      "alerts": {
+        "batch_small": "fire",
+        "mode_override": "clear",
+        "slow_poll": "clear",
+        "timeout_high": "clear"
+      },
+      "payload": {
+        "batch_size": 30,
+        "mode_name": "auto",
+        "poll_interval_s": 30,
+        "request_timeout": 5
+      }
+    }
+  },
+  "B-starts-new": {
+    "1": {
+      "alerts": {
+        "batch_small": "fire",
+        "mode_override": "fire",
+        "slow_poll": "fire",
+        "timeout_high": "fire"
+      },
+      "payload": {
+        "batch_size": 30,
+        "mode_name": "manual",
+        "poll_interval_s": 120,
+        "request_timeout": 12
+      }
+    },
+    "2": {
+      "alerts": {
+        "batch_small": "fire",
+        "mode_override": "fire",
+        "slow_poll": "fire",
+        "timeout_high": "fire"
+      },
+      "payload": {
+        "batch_size": 30,
+        "mode_name": "manual",
+        "poll_interval_s": 120,
+        "request_timeout": 12
+      }
+    },
+    "3": {
+      "alerts": {
+        "batch_small": "fire",
+        "mode_override": "fire",
+        "slow_poll": "fire",
+        "timeout_high": "fire"
+      },
+      "payload": {
+        "batch_size": 30,
+        "mode_name": "manual",
+        "poll_interval_s": 120,
+        "request_timeout": 12
+      }
+    },
+    "4": {
+      "alerts": {
+        "batch_small": "fire",
+        "mode_override": "fire",
+        "slow_poll": "fire",
+        "timeout_high": "fire"
+      },
+      "payload": {
+        "batch_size": 30,
+        "mode_name": "manual",
+        "poll_interval_s": 120,
+        "request_timeout": 12
+      }
+    },
+    "5": {
+      "alerts": {
+        "batch_small": "fire",
+        "mode_override": "fire",
+        "slow_poll": "fire",
+        "timeout_high": "fire"
+      },
+      "payload": {
+        "batch_size": 30,
+        "mode_name": "manual",
+        "poll_interval_s": 120,
+        "request_timeout": 12
+      }
+    }
+  },
+  "C-switch-after-window": {
+    "1": {
+      "alerts": {
+        "batch_small": "clear",
+        "mode_override": "fire",
+        "slow_poll": "clear",
+        "timeout_high": "fire"
+      },
+      "payload": {
+        "batch_size": 120,
+        "mode": "manual",
+        "poll_interval": 45,
+        "timeout": 9
+      }
+    },
+    "2": {
+      "alerts": {
+        "batch_small": "clear",
+        "mode_override": "fire",
+        "slow_poll": "clear",
+        "timeout_high": "fire"
+      },
+      "payload": {
+        "batch_size": 120,
+        "mode": "manual",
+        "poll_interval": 45,
+        "timeout": 9
+      }
+    },
+    "3": {
+      "alerts": {
+        "batch_small": "clear",
+        "mode_override": "fire",
+        "slow_poll": "clear",
+        "timeout_high": "fire"
+      },
+      "payload": {
+        "batch_size": 120,
+        "mode": "manual",
+        "poll_interval": 45,
+        "timeout": 9
+      }
+    },
+    "4": {
+      "alerts": {
+        "batch_small": "clear",
+        "mode_override": "fire",
+        "slow_poll": "clear",
+        "timeout_high": "fire"
+      },
+      "payload": {
+        "batch_size": 120,
+        "mode": "manual",
+        "poll_interval": 45,
+        "timeout": 9
+      }
+    },
+    "5": {
+      "alerts": {
+        "batch_small": "clear",
+        "mode_override": "fire",
+        "slow_poll": "clear",
+        "timeout_high": "fire"
+      },
+      "payload": {
+        "batch_size": 120,
+        "mode": "manual",
+        "poll_interval": 45,
+        "timeout": 9
+      }
+    }
+  },
+  "D-migrated-both-keys": {
+    "1": {
+      "alerts": {
+        "batch_small": "fire",
+        "mode_override": "fire",
+        "slow_poll": "fire",
+        "timeout_high": "fire"
+      },
+      "payload": {
+        "batch_size": 30,
+        "mode_name": "manual",
+        "poll_interval_s": 120,
+        "request_timeout": 12
+      }
+    },
+    "2": {
+      "alerts": {
+        "batch_small": "fire",
+        "mode_override": "fire",
+        "slow_poll": "fire",
+        "timeout_high": "fire"
+      },
+      "payload": {
+        "batch_size": 30,
+        "mode_name": "manual",
+        "poll_interval_s": 120,
+        "request_timeout": 12
+      }
+    },
+    "3": {
+      "alerts": {
+        "batch_small": "fire",
+        "mode_override": "fire",
+        "slow_poll": "fire",
+        "timeout_high": "fire"
+      },
+      "payload": {
+        "batch_size": 30,
+        "mode_name": "manual",
+        "poll_interval_s": 120,
+        "request_timeout": 12
+      }
+    },
+    "4": {
+      "alerts": {
+        "batch_small": "fire",
+        "mode_override": "fire",
+        "slow_poll": "fire",
+        "timeout_high": "fire"
+      },
+      "payload": {
+        "batch_size": 30,
+        "mode_name": "manual",
+        "poll_interval_s": 120,
+        "request_timeout": 12
+      }
+    },
+    "5": {
+      "alerts": {
+        "batch_small": "fire",
+        "mode_override": "fire",
+        "slow_poll": "fire",
+        "timeout_high": "fire"
+      },
+      "payload": {
+        "batch_size": 30,
+        "mode_name": "manual",
+        "poll_interval_s": 120,
+        "request_timeout": 12
+      }
+    }
+  },
+  "E-defaults-only": {
+    "1": {
+      "alerts": {
+        "batch_small": "clear",
+        "mode_override": "clear",
+        "slow_poll": "clear",
+        "timeout_high": "fire"
+      },
+      "payload": {
+        "batch_size": 100,
+        "mode": "auto",
+        "poll_interval": 30,
+        "timeout": 10
+      }
+    },
+    "2": {
+      "alerts": {
+        "batch_small": "clear",
+        "mode_override": "clear",
+        "slow_poll": "clear",
+        "timeout_high": "clear"
+      },
+      "payload": {
+        "batch_size": 200,
+        "mode_name": "auto",
+        "poll_interval_s": 30,
+        "request_timeout": 5
+      }
+    },
+    "3": {
+      "alerts": {
+        "batch_small": "clear",
+        "mode_override": "clear",
+        "slow_poll": "clear",
+        "timeout_high": "clear"
+      },
+      "payload": {
+        "batch_size": 200,
+        "mode_name": "auto",
+        "poll_interval_s": 30,
+        "request_timeout": 5
+      }
+    },
+    "4": {
+      "alerts": {
+        "batch_small": "clear",
+        "mode_override": "clear",
+        "slow_poll": "clear",
+        "timeout_high": "clear"
+      },
+      "payload": {
+        "batch_size": 200,
+        "mode_name": "auto",
+        "poll_interval_s": 30,
+        "request_timeout": 5
+      }
+    },
+    "5": {
+      "alerts": {
+        "batch_small": "clear",
+        "mode_override": "clear",
+        "slow_poll": "clear",
+        "timeout_high": "clear"
+      },
+      "payload": {
+        "batch_size": 200,
+        "mode_name": "auto",
+        "poll_interval_s": 30,
+        "request_timeout": 5
+      }
+    }
+  }
+}
